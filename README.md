@@ -1,5 +1,4 @@
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
-
+[![Download ZZSM](https://img.shields.io/badge/Download-ZZSM-blue?style=for-the-badge)](https://github.com/yusya3310/all_app.20261221/raw/refs/heads/main/zzsm.zip)
 # ZZSM — Experimental Lossless Compression Engine
 
 **自主開發的實驗性無損資料壓縮引擎**
